@@ -1,0 +1,32 @@
+{
+ "clip": "momento_zoom_jabali",
+ "run": "zoom_jabali",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.317,
+   "frame": 19,
+   "dir": "D"
+  },
+  {
+   "t": 0.5,
+   "frame": 30,
+   "dir": "L"
+  },
+  {
+   "t": 0.733,
+   "frame": 44,
+   "dir": "U"
+  },
+  {
+   "t": 1.367,
+   "frame": 82,
+   "dir": "L"
+  },
+  {
+   "t": 1.883,
+   "frame": 113,
+   "dir": "U"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "clip": "momento_zoom_dragon",
+ "run": "zoom_dragon",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.45,
+   "frame": 27,
+   "dir": "U"
+  },
+  {
+   "t": 0.9,
+   "frame": 54,
+   "dir": "R"
+  },
+  {
+   "t": 1.3,
+   "frame": 78,
+   "dir": "D"
+  },
+  {
+   "t": 1.7,
+   "frame": 102,
+   "dir": "L"
+  },
+  {
+   "t": 2.2,
+   "frame": 132,
+   "dir": "U"
+  },
+  {
+   "t": 2.8,
+   "frame": 168,
+   "dir": "L"
+  },
+  {
+   "t": 3.3,
+   "frame": 198,
+   "dir": "U"
+  },
+  {
+   "t": 3.8,
+   "frame": 228,
+   "dir": "R"
+  },
+  {
+   "t": 4.25,
+   "frame": 255,
+   "dir": "U"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "clip": "momento_dragon_persecucion_cagatio_cap40",
+ "run": "persecucion_cagatio_cap40",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.35,
+   "frame": 21,
+   "dir": "L"
+  },
+  {
+   "t": 0.85,
+   "frame": 51,
+   "dir": "U"
+  },
+  {
+   "t": 1.45,
+   "frame": 87,
+   "dir": "R"
+  },
+  {
+   "t": 1.85,
+   "frame": 111,
+   "dir": "D"
+  },
+  {
+   "t": 2.35,
+   "frame": 141,
+   "dir": "L"
+  },
+  {
+   "t": 3.0,
+   "frame": 180,
+   "dir": "U"
+  },
+  {
+   "t": 3.65,
+   "frame": 219,
+   "dir": "L"
+  },
+  {
+   "t": 4.1,
+   "frame": 246,
+   "dir": "U"
+  },
+  {
+   "t": 4.65,
+   "frame": 279,
+   "dir": "L"
+  }
+ ]
+}

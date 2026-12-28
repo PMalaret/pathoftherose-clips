@@ -1,0 +1,32 @@
+{
+ "clip": "momento_derrota_espinas_saci",
+ "run": "derrota_espinas_saci",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.133,
+   "frame": 8,
+   "dir": "U"
+  },
+  {
+   "t": 0.567,
+   "frame": 34,
+   "dir": "L"
+  },
+  {
+   "t": 0.9,
+   "frame": 54,
+   "dir": "U"
+  },
+  {
+   "t": 1.333,
+   "frame": 80,
+   "dir": "R"
+  },
+  {
+   "t": 2.367,
+   "frame": 142,
+   "dir": "D"
+  }
+ ]
+}

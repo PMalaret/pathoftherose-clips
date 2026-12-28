@@ -1,0 +1,42 @@
+{
+ "clip": "momento_dragon_persecucion_cracknut_cap28",
+ "run": "persecucion_cracknut_cap28",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 1.5,
+   "frame": 90,
+   "dir": "R"
+  },
+  {
+   "t": 2.0,
+   "frame": 120,
+   "dir": "U"
+  },
+  {
+   "t": 2.45,
+   "frame": 147,
+   "dir": "L"
+  },
+  {
+   "t": 3.0,
+   "frame": 180,
+   "dir": "U"
+  },
+  {
+   "t": 3.65,
+   "frame": 219,
+   "dir": "L"
+  },
+  {
+   "t": 4.15,
+   "frame": 249,
+   "dir": "U"
+  },
+  {
+   "t": 4.6,
+   "frame": 276,
+   "dir": "R"
+  }
+ ]
+}

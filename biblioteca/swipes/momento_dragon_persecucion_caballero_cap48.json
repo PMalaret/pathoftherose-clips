@@ -1,0 +1,42 @@
+{
+ "clip": "momento_dragon_persecucion_caballero_cap48",
+ "run": "persecucion_caballero_cap48",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 1.35,
+   "frame": 81,
+   "dir": "L"
+  },
+  {
+   "t": 2.0,
+   "frame": 120,
+   "dir": "U"
+  },
+  {
+   "t": 2.45,
+   "frame": 147,
+   "dir": "L"
+  },
+  {
+   "t": 3.0,
+   "frame": 180,
+   "dir": "U"
+  },
+  {
+   "t": 3.65,
+   "frame": 219,
+   "dir": "R"
+  },
+  {
+   "t": 4.15,
+   "frame": 249,
+   "dir": "U"
+  },
+  {
+   "t": 4.8,
+   "frame": 288,
+   "dir": "L"
+  }
+ ]
+}

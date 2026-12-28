@@ -1,0 +1,17 @@
+{
+ "clip": "momento_casi_jabali",
+ "run": "lento_casi_jabali",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.283,
+   "frame": 17,
+   "dir": "L"
+  },
+  {
+   "t": 0.8,
+   "frame": 48,
+   "dir": "U"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "clip": "pantalla_partida_torpe_cap25",
+ "run": "partida_torpe_cap25",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.3,
+   "frame": 18,
+   "dir": "U"
+  },
+  {
+   "t": 0.983,
+   "frame": 59,
+   "dir": "R"
+  },
+  {
+   "t": 1.917,
+   "frame": 115,
+   "dir": "D"
+  },
+  {
+   "t": 2.783,
+   "frame": 167,
+   "dir": "U"
+  },
+  {
+   "t": 3.733,
+   "frame": 224,
+   "dir": "R"
+  },
+  {
+   "t": 4.5,
+   "frame": 270,
+   "dir": "U"
+  },
+  {
+   "t": 5.2,
+   "frame": 312,
+   "dir": "L"
+  },
+  {
+   "t": 6.117,
+   "frame": 367,
+   "dir": "U"
+  },
+  {
+   "t": 7.133,
+   "frame": 428,
+   "dir": "R"
+  },
+  {
+   "t": 8.083,
+   "frame": 485,
+   "dir": "U"
+  },
+  {
+   "t": 8.867,
+   "frame": 532,
+   "dir": "L"
+  },
+  {
+   "t": 9.9,
+   "frame": 594,
+   "dir": "R"
+  }
+ ]
+}

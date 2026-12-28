@@ -1,0 +1,37 @@
+{
+ "clip": "momento_derrota_dragon_saci",
+ "run": "derrota_dragon_saci",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.3,
+   "frame": 18,
+   "dir": "U"
+  },
+  {
+   "t": 0.85,
+   "frame": 51,
+   "dir": "R"
+  },
+  {
+   "t": 1.35,
+   "frame": 81,
+   "dir": "U"
+  },
+  {
+   "t": 1.8,
+   "frame": 108,
+   "dir": "R"
+  },
+  {
+   "t": 2.2,
+   "frame": 132,
+   "dir": "D"
+  },
+  {
+   "t": 2.5,
+   "frame": 150,
+   "dir": "L"
+  }
+ ]
+}

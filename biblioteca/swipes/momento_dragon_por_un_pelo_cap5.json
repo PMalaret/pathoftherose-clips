@@ -1,0 +1,42 @@
+{
+ "clip": "momento_dragon_por_un_pelo_cap5",
+ "run": "pelo_dragon_cap5",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 1.233,
+   "frame": 74,
+   "dir": "R"
+  },
+  {
+   "t": 2.033,
+   "frame": 122,
+   "dir": "D"
+  },
+  {
+   "t": 2.533,
+   "frame": 152,
+   "dir": "R"
+  },
+  {
+   "t": 3.183,
+   "frame": 191,
+   "dir": "U"
+  },
+  {
+   "t": 3.883,
+   "frame": 233,
+   "dir": "L"
+  },
+  {
+   "t": 4.583,
+   "frame": 275,
+   "dir": "U"
+  },
+  {
+   "t": 4.983,
+   "frame": 299,
+   "dir": "L"
+  }
+ ]
+}

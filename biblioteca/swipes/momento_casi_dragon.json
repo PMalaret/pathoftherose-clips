@@ -1,0 +1,57 @@
+{
+ "clip": "momento_casi_dragon",
+ "run": "lento_casi_dragon",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.2,
+   "frame": 12,
+   "dir": "U"
+  },
+  {
+   "t": 0.75,
+   "frame": 45,
+   "dir": "R"
+  },
+  {
+   "t": 1.25,
+   "frame": 75,
+   "dir": "U"
+  },
+  {
+   "t": 1.7,
+   "frame": 102,
+   "dir": "R"
+  },
+  {
+   "t": 2.1,
+   "frame": 126,
+   "dir": "D"
+  },
+  {
+   "t": 2.5,
+   "frame": 150,
+   "dir": "L"
+  },
+  {
+   "t": 3.0,
+   "frame": 180,
+   "dir": "U"
+  },
+  {
+   "t": 3.6,
+   "frame": 216,
+   "dir": "L"
+  },
+  {
+   "t": 4.1,
+   "frame": 246,
+   "dir": "U"
+  },
+  {
+   "t": 4.6,
+   "frame": 276,
+   "dir": "R"
+  }
+ ]
+}

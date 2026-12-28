@@ -1,0 +1,52 @@
+{
+ "clip": "momento_derrota_avispa_saci",
+ "run": "derrota_avispa_saci",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.067,
+   "frame": 4,
+   "dir": "U"
+  },
+  {
+   "t": 0.35,
+   "frame": 21,
+   "dir": "L"
+  },
+  {
+   "t": 0.583,
+   "frame": 35,
+   "dir": "D"
+  },
+  {
+   "t": 0.867,
+   "frame": 52,
+   "dir": "L"
+  },
+  {
+   "t": 1.2,
+   "frame": 72,
+   "dir": "U"
+  },
+  {
+   "t": 1.633,
+   "frame": 98,
+   "dir": "R"
+  },
+  {
+   "t": 2.067,
+   "frame": 124,
+   "dir": "U"
+  },
+  {
+   "t": 2.4,
+   "frame": 144,
+   "dir": "R"
+  },
+  {
+   "t": 2.5,
+   "frame": 150,
+   "dir": "U"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "clip": "momento_cuervo_recupera_caballero_cap38",
+ "run": "cuervo_caballero_cap38",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 1.217,
+   "frame": 73,
+   "dir": "R"
+  },
+  {
+   "t": 1.5,
+   "frame": 90,
+   "dir": "D"
+  },
+  {
+   "t": 1.733,
+   "frame": 104,
+   "dir": "L"
+  },
+  {
+   "t": 2.167,
+   "frame": 130,
+   "dir": "D"
+  },
+  {
+   "t": 2.45,
+   "frame": 147,
+   "dir": "L"
+  },
+  {
+   "t": 2.833,
+   "frame": 170,
+   "dir": "U"
+  },
+  {
+   "t": 3.117,
+   "frame": 187,
+   "dir": "L"
+  },
+  {
+   "t": 3.35,
+   "frame": 201,
+   "dir": "D"
+  },
+  {
+   "t": 3.633,
+   "frame": 218,
+   "dir": "L"
+  },
+  {
+   "t": 3.967,
+   "frame": 238,
+   "dir": "D"
+  },
+  {
+   "t": 4.2,
+   "frame": 252,
+   "dir": "L"
+  },
+  {
+   "t": 4.433,
+   "frame": 266,
+   "dir": "D"
+  },
+  {
+   "t": 4.717,
+   "frame": 283,
+   "dir": "U"
+  },
+  {
+   "t": 5.0,
+   "frame": 300,
+   "dir": "R"
+  },
+  {
+   "t": 5.383,
+   "frame": 323,
+   "dir": "D"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "clip": "momento_casi_avispa",
+ "run": "lento_casi_avispa",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.133,
+   "frame": 8,
+   "dir": "D"
+  },
+  {
+   "t": 0.417,
+   "frame": 25,
+   "dir": "L"
+  },
+  {
+   "t": 0.75,
+   "frame": 45,
+   "dir": "U"
+  },
+  {
+   "t": 1.183,
+   "frame": 71,
+   "dir": "R"
+  },
+  {
+   "t": 1.567,
+   "frame": 94,
+   "dir": "U"
+  },
+  {
+   "t": 1.9,
+   "frame": 114,
+   "dir": "R"
+  },
+  {
+   "t": 2.6,
+   "frame": 156,
+   "dir": "U"
+  },
+  {
+   "t": 2.983,
+   "frame": 179,
+   "dir": "R"
+  },
+  {
+   "t": 3.267,
+   "frame": 196,
+   "dir": "U"
+  },
+  {
+   "t": 3.55,
+   "frame": 213,
+   "dir": "L"
+  },
+  {
+   "t": 3.883,
+   "frame": 233,
+   "dir": "U"
+  }
+ ]
+}

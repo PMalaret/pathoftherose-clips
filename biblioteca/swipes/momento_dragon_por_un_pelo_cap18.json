@@ -1,0 +1,32 @@
+{
+ "clip": "momento_dragon_por_un_pelo_cap18",
+ "run": "pelo_dragon_cap18",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 2.5,
+   "frame": 150,
+   "dir": "L"
+  },
+  {
+   "t": 3.0,
+   "frame": 180,
+   "dir": "U"
+  },
+  {
+   "t": 3.85,
+   "frame": 231,
+   "dir": "L"
+  },
+  {
+   "t": 4.3,
+   "frame": 258,
+   "dir": "D"
+  },
+  {
+   "t": 4.8,
+   "frame": 288,
+   "dir": "L"
+  }
+ ]
+}

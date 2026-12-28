@@ -1,0 +1,37 @@
+{
+ "clip": "momento_derrota_jabali",
+ "run": "derrota_jabali_caballero",
+ "fps": 60,
+ "swipes": [
+  {
+   "t": 0.233,
+   "frame": 14,
+   "dir": "L"
+  },
+  {
+   "t": 0.667,
+   "frame": 40,
+   "dir": "D"
+  },
+  {
+   "t": 0.85,
+   "frame": 51,
+   "dir": "L"
+  },
+  {
+   "t": 1.083,
+   "frame": 65,
+   "dir": "U"
+  },
+  {
+   "t": 1.717,
+   "frame": 103,
+   "dir": "L"
+  },
+  {
+   "t": 2.367,
+   "frame": 142,
+   "dir": "U"
+  }
+ ]
+}
