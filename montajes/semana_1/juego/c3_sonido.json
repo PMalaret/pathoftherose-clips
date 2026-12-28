@@ -1,0 +1,65 @@
+{
+ "salida": "c3_sonido",
+ "planos": [
+  {
+   "clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4",
+   "desde": 26.2,
+   "hasta": 27.3
+  },
+  {
+   "clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4",
+   "desde": 6.6,
+   "hasta": 7.4
+  },
+  {
+   "clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4",
+   "desde": 8.4,
+   "hasta": 9.05
+  },
+  {
+   "clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4",
+   "desde": 11.0,
+   "hasta": 11.75
+  },
+  {
+   "clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4",
+   "desde": 28.7,
+   "hasta": 29.95
+  }
+ ],
+ "notas": "Monedas y rosas en cadena del capítulo 30; solo efectos del juego.",
+ "duracion": 6.0,
+ "sfx_vol": 1.35,
+ "musica": null,
+ "sonidos": [
+  {
+   "en": 3.65,
+   "archivo": "musica/victoria_perfecta.ogg",
+   "vol": 0.6
+  }
+ ],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 1.6,
+   "y": 330,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "SUBE EL VOLUMEN",
+     "entrada": "pop"
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 4.55
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": []
+  }
+ }
+}

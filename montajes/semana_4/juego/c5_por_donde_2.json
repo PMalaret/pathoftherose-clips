@@ -1,0 +1,118 @@
+{
+ "salida": "c5_por_donde_2",
+ "planos": [
+  {
+   "clip": "floral/puzle_cap3_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 3.4
+  },
+  {
+   "clip": "floral/puzle_cap3_sfx.mp4",
+   "desde": 4.6,
+   "hasta": 14.2,
+   "vel": 2.5
+  },
+  {
+   "clip": "floral/puzle_cap3_sfx.mp4",
+   "desde": 14.4,
+   "hasta": 16.0
+  }
+ ],
+ "notas": "Reto: el laberinto entero, cuenta atrás, la solución a x2,5 y la ruta trazada.",
+ "duracion": 10.29,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/laberinto.ogg",
+  "desde": 0.0,
+  "vol": 0.35,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 3.4,
+   "y": 300,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "3 ROSAS. ¿POR DÓNDE?",
+     "fs": 76,
+     "entrada": "pop"
+    },
+    {
+     "en": 1.0,
+     "texto": "3",
+     "fs": 110,
+     "sonido": "toque"
+    },
+    {
+     "en": 1.8,
+     "texto": "2",
+     "fs": 110,
+     "sonido": "toque"
+    },
+    {
+     "en": 2.6,
+     "texto": "1",
+     "fs": 110,
+     "sonido": "toque"
+    }
+   ]
+  },
+  {
+   "desde": 7.24,
+   "hasta": 8.84,
+   "y": 300,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 7.24,
+     "texto": "¿LO VISTE?",
+     "estilo": "jugar",
+     "fs": 104,
+     "entrada": "golpe"
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 8.84
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": [
+    {
+     "desde": 0.0,
+     "hasta": 3.4,
+     "y": 300,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "PAUSA Y PIÉNSALO",
+       "entrada": "pop"
+      }
+     ]
+    },
+    {
+     "desde": 7.24,
+     "hasta": 8.84,
+     "y": 300,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 7.24,
+       "texto": "¿LO VISTE?",
+       "estilo": "jugar",
+       "fs": 104,
+       "entrada": "golpe"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

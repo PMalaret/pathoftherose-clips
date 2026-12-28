@@ -1,0 +1,65 @@
+{
+ "salida": "c16_reyes",
+ "planos": [
+  {
+   "clip": "general/tienda_skins_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 6.3,
+   "vel": 2.0
+  }
+ ],
+ "notas": "Las cartas de la tienda de skins pasan rápido; sin cartas «Próximamente».",
+ "duracion": 4.6,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.38,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 3.15,
+   "y": 1340,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "PARA EL VÍDEO",
+     "entrada": "pop"
+    },
+    {
+     "en": 1.4,
+     "texto": "ESA TE TRAEN LOS REYES",
+     "fs": 70,
+     "sonido": "pestana"
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 3.15
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": [
+    {
+     "desde": 0.0,
+     "hasta": 3.15,
+     "y": 1340,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "¿CUÁL TE TOCA?",
+       "entrada": "pop"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

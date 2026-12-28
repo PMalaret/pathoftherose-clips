@@ -1,0 +1,79 @@
+{
+ "salida": "c4_swipe",
+ "planos": [
+  {
+   "clip": "floral/mecanica_swipe_mano_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 5.8
+  }
+ ],
+ "notas": "La mano del juego hace cada swipe en el capítulo 2.",
+ "duracion": 7.25,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.35,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 5.8,
+   "y": 330,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "UN SWIPE…",
+     "entrada": "pop"
+    },
+    {
+     "en": 1.2,
+     "texto": "…Y NO PARAS HASTA EL MURO",
+     "fs": 66,
+     "sonido": "pestana"
+    },
+    {
+     "en": 3.6,
+     "texto": "¿TE ATREVES?",
+     "estilo": "jugar",
+     "fs": 104,
+     "entrada": "golpe"
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 5.8
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": [
+    {
+     "desde": 1.2,
+     "hasta": 5.8,
+     "y": 330,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 1.2,
+       "texto": "NO PARAS HASTA EL MURO",
+       "fs": 70,
+       "sonido": "modal_abrir"
+      },
+      {
+       "en": 3.6,
+       "texto": "¿TE ATREVES?",
+       "estilo": "jugar",
+       "fs": 104,
+       "entrada": "golpe"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

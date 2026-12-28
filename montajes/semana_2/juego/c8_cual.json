@@ -1,0 +1,197 @@
+{
+ "salida": "c8_cual",
+ "planos": [
+  {
+   "tipo": "mosaico",
+   "dur": 5.8,
+   "desde": 0.0,
+   "clips": [
+    "jardin/mosaico_caballero_cap48_sfx.mp4",
+    "jardin/mosaico_saci_cap48_sfx.mp4",
+    "jardin/mosaico_gargola_cap48_sfx.mp4",
+    "jardin/mosaico_cagatio_cap48_sfx.mp4"
+   ]
+  }
+ ],
+ "notas": "Caballero, Saci Pererê, Gárgola y Cagatió: mismo pasillo, misma ruta.",
+ "duracion": 7.25,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.38,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 5.8,
+   "y": 175,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "1",
+     "estilo": "jugar",
+     "fs": 96,
+     "entrada": "pop"
+    }
+   ],
+   "x": 90
+  },
+  {
+   "desde": 0.0,
+   "hasta": 5.8,
+   "y": 175,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "2",
+     "estilo": "jugar",
+     "fs": 96,
+     "entrada": "pop"
+    }
+   ],
+   "x": 630
+  },
+  {
+   "desde": 0.0,
+   "hasta": 5.8,
+   "y": 1135,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "3",
+     "estilo": "jugar",
+     "fs": 96,
+     "entrada": "pop"
+    }
+   ],
+   "x": 90
+  },
+  {
+   "desde": 0.0,
+   "hasta": 5.8,
+   "y": 1135,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "4",
+     "estilo": "jugar",
+     "fs": 96,
+     "entrada": "pop"
+    }
+   ],
+   "x": 630
+  },
+  {
+   "desde": 0.0,
+   "hasta": 5.8,
+   "y": 960,
+   "fs": 78,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "¿CON CUÁL JUEGAS?",
+     "entrada": "pop"
+    },
+    {
+     "en": 3.0,
+     "texto": "COMENTA 1, 2, 3 O 4",
+     "sonido": "pestana"
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 5.8
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": [
+    {
+     "desde": 0.0,
+     "hasta": 5.8,
+     "y": 175,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "1",
+       "estilo": "jugar",
+       "fs": 96,
+       "entrada": "pop"
+      }
+     ],
+     "x": 90
+    },
+    {
+     "desde": 0.0,
+     "hasta": 5.8,
+     "y": 175,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "2",
+       "estilo": "jugar",
+       "fs": 96,
+       "entrada": "pop"
+      }
+     ],
+     "x": 630
+    },
+    {
+     "desde": 0.0,
+     "hasta": 5.8,
+     "y": 1135,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "3",
+       "estilo": "jugar",
+       "fs": 96,
+       "entrada": "pop"
+      }
+     ],
+     "x": 90
+    },
+    {
+     "desde": 0.0,
+     "hasta": 5.8,
+     "y": 1135,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "4",
+       "estilo": "jugar",
+       "fs": 96,
+       "entrada": "pop"
+      }
+     ],
+     "x": 630
+    },
+    {
+     "desde": 1.0,
+     "hasta": 5.8,
+     "y": 960,
+     "fs": 78,
+     "pasos": [
+      {
+       "en": 1.0,
+       "texto": "COMENTA 1, 2, 3 O 4",
+       "sonido": "modal_abrir"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

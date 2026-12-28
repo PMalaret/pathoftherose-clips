@@ -1,0 +1,62 @@
+{
+ "salida": "c17_pasa_2",
+ "duracion": 5.15,
+ "base": {
+  "clip": "floral/momento_dragon_por_un_pelo_cap18_sfx.mp4",
+  "desde": 0.6,
+  "hasta": 4.3
+ },
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.42,
+  "fundido": 0.5
+ },
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 3.7,
+   "y": 370,
+   "fs": 92,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "¿PASA?",
+     "color": "crimson",
+     "entrada": "pop"
+    },
+    {
+     "en": 1.2,
+     "texto": "¿SÍ O NO?",
+     "color": "crimson",
+     "sonido": "pestana"
+    },
+    {
+     "en": 2.4,
+     "texto": "¡POR UN PELO!",
+     "estilo": "jugar",
+     "fs": 98,
+     "entrada": "golpe"
+    }
+   ],
+   "sellos": [
+    {
+     "en": 2.4,
+     "dx": 330,
+     "dy": 105,
+     "ancho": 150,
+     "rot": -14,
+     "sonido": "perfecta",
+     "vol": 0.85
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 3.7
+ },
+ "variantes": {
+  "A": {}
+ }
+}

@@ -1,8 +1,25 @@
 # Herramientas de montaje
 
-## Estilo vigente (aprobado por el autor el 26/10/2026)
+## Estilo vigente: «dentro del juego» (`montar_juego.py`, aprobado por el autor el 8/12/2026)
 
-Úsalo en todos los vídeos. Sustituye al estilo del 15/10 (más abajo, solo como referencia).
+Úsalo en todos los vídeos. Los guiones están en `../../montajes/` (ver su `LEEME.md`).
+
+Desde el 08/12/2026 el dueño rechaza los rótulos genéricos («se ve IA»): letra con contorno tipo editor, zooms, congelados y estelas. `montar_juego.py` pinta encima del juego solo piezas del propio juego, leídas del repo `path-of-the-rose` (o de `$POTR_JUEGO`):
+
+- **Cinta de la tienda** (`ribbon_crimson/green/pumpkin.png`, NinePatch como `ShopRibbon`) con texto Rosa Title crema: para las preguntas.
+- **Inscripción «¡Jugar!»** del mapa (oro `#e8a83c`, contorno verde de tallo): para el desenlace. **Halo de pergamino** («Capítulo N»): para líneas pequeñas.
+- **Sello de lacre** (`seal_close.png`) que cae como el ✓ de la Recompensa diaria (2,4 → 1 en 0,3 s, TRANS_BACK), con anillo dorado y pétalos.
+- **Cierre**: velo, icono de la tienda, logo del menú (`title.png`) con halo de pergamino cinta «¡YA DISPONIBLE!» e **insignia oficial de Google Play** del idioma (`marca/google_play_<idioma>.png`, tal cual, sin recolorear) sobre un charco de luz dorada con sombra suave, sin caja. Nunca «gratis» ni compras (decisión del dueño, 8/12/2026). Es la **plantilla por defecto aprobada por el dueño (8/12/2026)**: basta `"cierre": {"desde": t}` (y `"idioma"` si no es es; solo el texto es está aprobado). Se puede ajustar con `icono`, `logo`, `ys`, `texto`, `insignia`, `insignia_ancho`, `y_insignia`, `insignia_en`, `sonidos` (valores en `CIERRE_POR_DEFECTO`).
+- **Sonidos de SfxPlayer** en cada entrada (`modal_abrir`, `pestana`, `perfecta`, `toque`).
+- Juego a velocidad real: sin zoom, sin congelar, sin estela. El primer paso puede entrar con `"entrada": "pop"` para que el fotograma 0 ya se lea.
+
+Ejemplo: `montajes/semana_1/v2/c1_pasa_v4.json` (campos: `base`, `duracion`, `musica`, `cintas[].pasos[]` con `texto/estilo/color/fs/entrada/sonido`, `cintas[].sellos[]`, `cierre`, `variantes`).
+
+---
+
+## Estilo del 26/10/2026 (ya no se usa)
+
+Sustituyó al del 15/10 y lo sustituye el del 8/12. Solo como referencia.
 
 **Estructura (unos 10,5 s):** 3 planos de acción → final integrado.
 1. **Acción desde el primer fotograma.** Nada de logo ni intro al principio: el primer fotograma ya es un personaje moviéndose por el mapa, con su título visible.

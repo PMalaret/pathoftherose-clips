@@ -1,0 +1,63 @@
+{
+ "salida": "c12_2027_100",
+ "planos": [
+  {
+   "clip": "general/mapa_1_100_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 6.0
+  }
+ ],
+ "notas": "El mapa de capítulos: tallo del 1 al 50, telecabina y montaña del 51 al 100.",
+ "duracion": 7.45,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/menu_mapa.ogg",
+  "desde": 31.0,
+  "vol": 0.45,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 6.0,
+   "y": 1000,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "100 CAPÍTULOS",
+     "entrada": "pop"
+    },
+    {
+     "en": 3.2,
+     "texto": "¿HASTA CUÁL LLEGAS?",
+     "fs": 76,
+     "sonido": "pestana"
+    }
+   ]
+  },
+  {
+   "desde": 4.0,
+   "hasta": 6.0,
+   "y": 1165,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 4.0,
+     "texto": "EN 2027",
+     "estilo": "cinta",
+     "fs": 84,
+     "entrada": "golpe",
+     "color": "green"
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 6.0
+ },
+ "variantes": {
+  "A": {}
+ }
+}

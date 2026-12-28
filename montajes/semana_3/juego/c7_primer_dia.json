@@ -1,0 +1,145 @@
+{
+ "salida": "c7_primer_dia",
+ "planos": [
+  {
+   "tipo": "pila",
+   "dur": 8.9,
+   "audio": "abajo",
+   "arriba": {
+    "clip": "jardin/pantalla_partida_torpe_cap25_sfx.mp4",
+    "desde": 1.0,
+    "banda": 0.5
+   },
+   "abajo": {
+    "clip": "jardin/pantalla_partida_pro_cap25_sfx.mp4",
+    "desde": 1.0,
+    "banda": 0.5
+   }
+  }
+ ],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 8.9,
+   "y": 110,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "EL PRIMER DÍA",
+     "fs": 64,
+     "entrada": "pop"
+    }
+   ]
+  },
+  {
+   "desde": 0.0,
+   "hasta": 8.9,
+   "y": 1070,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "AL MES",
+     "fs": 64,
+     "entrada": "pop"
+    }
+   ]
+  },
+  {
+   "desde": 6.4,
+   "hasta": 8.9,
+   "y": 780,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 6.4,
+     "texto": "¿EN CUÁL ESTÁS?",
+     "estilo": "jugar",
+     "fs": 92,
+     "entrada": "golpe"
+    }
+   ]
+  }
+ ],
+ "notas": "Capítulo 25: arriba se duda y le alcanza el fuego; abajo, swipes de quien ya sabe.",
+ "duracion": 10.35,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.35,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cierre": {
+  "desde": 8.9
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "planos": [
+    {
+     "tipo": "pila",
+     "dur": 8.9,
+     "audio": "abajo",
+     "arriba": {
+      "clip": "jardin/pantalla_partida_pro_cap25_sfx.mp4",
+      "desde": 1.0,
+      "banda": 0.5
+     },
+     "abajo": {
+      "clip": "jardin/pantalla_partida_torpe_cap25_sfx.mp4",
+      "desde": 1.0,
+      "banda": 0.5
+     }
+    }
+   ],
+   "cintas": [
+    {
+     "desde": 0.0,
+     "hasta": 8.9,
+     "y": 110,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "AL MES",
+       "fs": 64,
+       "entrada": "pop"
+      }
+     ]
+    },
+    {
+     "desde": 0.0,
+     "hasta": 8.9,
+     "y": 1070,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "EL PRIMER DÍA",
+       "fs": 64,
+       "entrada": "pop"
+      }
+     ]
+    },
+    {
+     "desde": 6.4,
+     "hasta": 8.9,
+     "y": 780,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 6.4,
+       "texto": "¿EN CUÁL ESTÁS?",
+       "estilo": "jugar",
+       "fs": 92,
+       "entrada": "golpe"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

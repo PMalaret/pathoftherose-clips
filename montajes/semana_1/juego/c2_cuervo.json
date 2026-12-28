@@ -1,0 +1,120 @@
+{
+ "salida": "c2_cuervo",
+ "planos": [
+  {
+   "clip": "jardin/momento_cuervo_recupera_caballero_cap38_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 5.3
+  }
+ ],
+ "notas": "Cuervo ladrón, capítulo 38: roba una rosa y el caballero la recupera en su nido.",
+ "duracion": 6.75,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/laberinto.ogg",
+  "desde": 0.0,
+  "vol": 0.32,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 5.3,
+   "y": 330,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "¿Y ESE CUERVO?",
+     "entrada": "pop"
+    },
+    {
+     "en": 1.25,
+     "texto": "¡AL LADRÓN!",
+     "sonido": "pestana"
+    },
+    {
+     "en": 2.3,
+     "texto": "¿LO PERSIGUES?",
+     "sonido": "pestana"
+    },
+    {
+     "en": 4.6,
+     "texto": "¡RECUPERADA!",
+     "estilo": "jugar",
+     "fs": 104,
+     "entrada": "golpe"
+    }
+   ],
+   "sellos": [
+    {
+     "en": 4.6,
+     "dx": "auto",
+     "dy": 105,
+     "ancho": 150,
+     "rot": -14,
+     "sonido": "perfecta",
+     "vol": 0.85
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 5.3
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "planos": [
+    {
+     "clip": "jardin/momento_cuervo_recupera_caballero_cap38_sfx.mp4",
+     "desde": 1.15,
+     "hasta": 5.3
+    }
+   ],
+   "duracion": 5.6,
+   "cierre": {
+    "desde": 4.15
+   },
+   "cintas": [
+    {
+     "desde": 0.0,
+     "hasta": 4.15,
+     "y": 330,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "¡AL LADRÓN!",
+       "entrada": "pop"
+      },
+      {
+       "en": 1.15,
+       "texto": "¿LO PERSIGUES?",
+       "sonido": "pestana"
+      },
+      {
+       "en": 3.45,
+       "texto": "¡RECUPERADA!",
+       "estilo": "jugar",
+       "fs": 104,
+       "entrada": "golpe"
+      }
+     ],
+     "sellos": [
+      {
+       "en": 3.45,
+       "dx": "auto",
+       "dy": 105,
+       "ancho": 150,
+       "rot": -14,
+       "sonido": "perfecta",
+       "vol": 0.85
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "salida": "c4_escudo",
+ "planos": [
+  {
+   "tipo": "pila",
+   "dur": 2.7,
+   "audio": "ambos",
+   "arriba": {
+    "clip": "jardin/momento_avispa_sin_escudo_cap37_sfx.mp4",
+    "desde": 0.6,
+    "banda": 0.47
+   },
+   "abajo": {
+    "clip": "jardin/momento_avispa_con_escudo_cap37_sfx.mp4",
+    "desde": 0.6,
+    "banda": 0.47
+   }
+  }
+ ],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 2.7,
+   "y": 110,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "SIN ESCUDO",
+     "fs": 64,
+     "entrada": "pop"
+    }
+   ]
+  },
+  {
+   "desde": 0.0,
+   "hasta": 2.7,
+   "y": 1070,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "CON ESCUDO",
+     "fs": 64,
+     "entrada": "pop"
+    }
+   ]
+  },
+  {
+   "desde": 1.45,
+   "hasta": 2.7,
+   "y": 800,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 1.45,
+     "texto": "UNA VIDA MENOS",
+     "estilo": "jugar",
+     "fs": 84,
+     "entrada": "golpe"
+    }
+   ]
+  },
+  {
+   "desde": 1.45,
+   "hasta": 2.7,
+   "y": 1290,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 1.45,
+     "texto": "¡INTACTO!",
+     "estilo": "jugar",
+     "fs": 92,
+     "entrada": "golpe"
+    }
+   ]
+  }
+ ],
+ "notas": "La misma avispa del capítulo 37, con y sin Escudo.",
+ "duracion": 4.15,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.35,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cierre": {
+  "desde": 2.7
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "planos": [
+    {
+     "tipo": "pila",
+     "dur": 2.7,
+     "audio": "ambos",
+     "arriba": {
+      "clip": "jardin/momento_avispa_sin_escudo_cap37_sfx.mp4",
+      "desde": 0.6,
+      "banda": 0.47
+     },
+     "abajo": {
+      "clip": "jardin/momento_avispa_con_escudo_cap37_sfx.mp4",
+      "desde": 0.6,
+      "banda": 0.47
+     }
+    }
+   ],
+   "cintas": [
+    {
+     "desde": 1.4,
+     "hasta": 2.7,
+     "y": 110,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 1.4,
+       "texto": "SIN ESCUDO",
+       "fs": 64,
+       "entrada": "pop"
+      }
+     ]
+    },
+    {
+     "desde": 1.4,
+     "hasta": 2.7,
+     "y": 1070,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 1.4,
+       "texto": "CON ESCUDO",
+       "fs": 64,
+       "entrada": "pop"
+      }
+     ]
+    },
+    {
+     "desde": 1.45,
+     "hasta": 2.7,
+     "y": 800,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 1.45,
+       "texto": "UNA VIDA MENOS",
+       "estilo": "jugar",
+       "fs": 84,
+       "entrada": "golpe"
+      }
+     ]
+    },
+    {
+     "desde": 1.45,
+     "hasta": 2.7,
+     "y": 1290,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 1.45,
+       "texto": "¡INTACTO!",
+       "estilo": "jugar",
+       "fs": 92,
+       "entrada": "golpe"
+      }
+     ]
+    },
+    {
+     "desde": 0.0,
+     "hasta": 1.4,
+     "y": 960,
+     "fs": 80,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "¿QUÉ CAMBIA?",
+       "entrada": "pop"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
