@@ -1,0 +1,98 @@
+{
+ "salida": "c1_pasa_v4",
+ "duracion": 5.45,
+ "base": {
+  "clip": "jardin/momento_dragon_persecucion_sfx.mp4",
+  "desde": 0.75,
+  "hasta": 5.0
+ },
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.42,
+  "fundido": 0.5
+ },
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 3.8,
+   "y": 370,
+   "fs": 92,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "¿PASA?",
+     "color": "crimson",
+     "entrada": "pop"
+    },
+    {
+     "en": 1.05,
+     "texto": "¿SÍ O NO?",
+     "color": "crimson",
+     "sonido": "pestana"
+    },
+    {
+     "en": 2.3,
+     "texto": "¡POR UN PELO!",
+     "estilo": "jugar",
+     "fs": 98,
+     "entrada": "golpe"
+    }
+   ],
+   "sellos": [
+    {
+     "en": 2.3,
+     "dx": 330,
+     "dy": 105,
+     "ancho": 150,
+     "rot": -14,
+     "sonido": "perfecta",
+     "vol": 0.85
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 3.8
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": [
+    {
+     "desde": 1.05,
+     "hasta": 3.8,
+     "y": 370,
+     "fs": 92,
+     "pasos": [
+      {
+       "en": 1.05,
+       "texto": "¿SÍ O NO?",
+       "color": "crimson",
+       "sonido": "modal_abrir"
+      },
+      {
+       "en": 2.3,
+       "texto": "¡POR UN PELO!",
+       "estilo": "jugar",
+       "fs": 98,
+       "entrada": "golpe"
+      }
+     ],
+     "sellos": [
+      {
+       "en": 2.3,
+       "dx": 330,
+       "dy": 105,
+       "ancho": 150,
+       "rot": -14,
+       "sonido": "perfecta",
+       "vol": 0.85
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

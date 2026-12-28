@@ -1,0 +1,132 @@
+{
+ "salida": "c4_escudo",
+ "notas": "Sin Escudo / Con Escudo: la misma avispa del capítulo 50, pantalla partida, golpe en cámara lenta.",
+ "planos": [
+  {
+   "pila": [
+    {
+     "clip": "jardin/momento_casi_sfx.mp4",
+     "banda": 0.45
+    },
+    {
+     "clip": "jardin/momento_escudo_sfx.mp4",
+     "banda": 0.45
+    }
+   ],
+   "desde": 0.62,
+   "hasta": 0.95,
+   "vel": 1.0
+  },
+  {
+   "pila": [
+    {
+     "clip": "jardin/momento_casi_sfx.mp4",
+     "banda": 0.45
+    },
+    {
+     "clip": "jardin/momento_escudo_sfx.mp4",
+     "banda": 0.45
+    }
+   ],
+   "desde": 0.95,
+   "hasta": 1.5,
+   "vel": 0.3,
+   "estela": false,
+   "congela": 0.5
+  },
+  {
+   "pila": [
+    {
+     "clip": "jardin/momento_casi_sfx.mp4",
+     "banda": 0.45
+    },
+    {
+     "clip": "jardin/momento_escudo_sfx.mp4",
+     "banda": 0.45
+    }
+   ],
+   "desde": 1.5,
+   "hasta": 2.0,
+   "vel": 1.0
+  }
+ ],
+ "textos": [
+  {
+   "t0": 0.0,
+   "t1": 9,
+   "texto": "SIN ESCUDO",
+   "size": 92,
+   "y": 30,
+   "pop": false
+  },
+  {
+   "t0": 0.0,
+   "t1": 9,
+   "texto": "CON ESCUDO",
+   "size": 92,
+   "y": 990,
+   "pop": false
+  },
+  {
+   "t0": 1.9,
+   "t1": 9,
+   "texto": "UNA VIDA MENOS",
+   "size": 96,
+   "y": 760
+  },
+  {
+   "t0": 1.9,
+   "t1": 9,
+   "texto": "INTACTO",
+   "size": 110,
+   "y": 1290
+  }
+ ],
+ "cta": {
+  "texto": "Path of the Rose · Android",
+  "desde": 0.5,
+  "x": 40,
+  "y": 1400
+ },
+ "audio": {
+  "musica": {
+   "archivo": "musica/dragon_60s.ogg",
+   "desde": 3.65,
+   "vol": 0.45
+  },
+  "golpes": [
+   0.4
+  ]
+ },
+ "bucle": 0.2,
+ "variantes": {
+  "A": {},
+  "B": {
+   "textos": [
+    {
+     "t0": 0.0,
+     "t1": 1.9,
+     "texto": "¿QUÉ CAMBIA?",
+     "size": 120,
+     "y": 885
+    },
+    {
+     "t0": 1.9,
+     "t1": 9,
+     "texto": "SIN ESCUDO: UNA VIDA MENOS",
+     "size": 70,
+     "y": 760,
+     "pop": false
+    },
+    {
+     "t0": 1.9,
+     "t1": 9,
+     "texto": "CON ESCUDO: INTACTO",
+     "size": 70,
+     "y": 1290,
+     "pop": false
+    }
+   ]
+  }
+ }
+}

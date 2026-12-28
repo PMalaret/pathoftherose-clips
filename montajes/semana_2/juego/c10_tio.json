@@ -1,0 +1,94 @@
+{
+ "salida": "c10_tio",
+ "planos": [
+  {
+   "clip": "jardin/momento_dragon_persecucion_cagatio_cap40_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 4.9
+  }
+ ],
+ "notas": "Cagatió (skin de la tienda, 45 rosas) huyendo del dragón en el capítulo 40.",
+ "duracion": 6.35,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.4,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 4.9,
+   "y": 330,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "NI EN NAVIDAD PARA",
+     "entrada": "pop"
+    },
+    {
+     "en": 3.4,
+     "texto": "¡BON NADAL!",
+     "estilo": "jugar",
+     "fs": 104,
+     "entrada": "golpe"
+    }
+   ],
+   "sellos": [
+    {
+     "en": 3.4,
+     "dx": "auto",
+     "dy": 105,
+     "ancho": 150,
+     "rot": -14,
+     "sonido": "perfecta",
+     "vol": 0.85
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 4.9
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": [
+    {
+     "desde": 1.0,
+     "hasta": 4.9,
+     "y": 330,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 1.0,
+       "texto": "NI EN NAVIDAD PARA",
+       "sonido": "modal_abrir"
+      },
+      {
+       "en": 3.4,
+       "texto": "¡BON NADAL!",
+       "estilo": "jugar",
+       "fs": 104,
+       "entrada": "golpe"
+      }
+     ],
+     "sellos": [
+      {
+       "en": 3.4,
+       "dx": "auto",
+       "dy": 105,
+       "ancho": 150,
+       "rot": -14,
+       "sonido": "perfecta",
+       "vol": 0.85
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

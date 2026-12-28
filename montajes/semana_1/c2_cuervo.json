@@ -1,0 +1,26 @@
+{
+ "salida": "c2_cuervo",
+ "notas": "POV: aparece el cuervo. Capítulo 15 (Jardín floral): roba la rosa, la lleva al nido. Robo en cámara lenta.",
+ "planos": [
+  {"clip": "general/peligro_cuervo_sfx.mp4", "desde": 1.55, "hasta": 2.35, "vel": 1.2, "zoom": 1.12, "foco": [0.5, 0.5]},
+  {"clip": "general/peligro_cuervo_sfx.mp4", "desde": 2.35, "hasta": 3.6, "vel": 0.55, "zoom": 1.12, "foco": [0.5, 0.5], "estela": false},
+  {"clip": "general/peligro_cuervo_sfx.mp4", "desde": 3.6, "hasta": 5.4, "vel": 0.9, "zoom": 1.12, "foco": [0.5, 0.5], "estela": false}
+ ],
+ "textos": [
+  {"t0": 0.0, "t1": 0.66, "texto": "POV: VAS A POR\nLA ROSA…", "size": 112, "y": 210},
+  {"t0": 0.67, "t1": 2.9, "texto": "…Y APARECE ÉL", "size": 128, "y": 210},
+  {"t0": 3.3, "t1": 9, "texto": "¿LO PERSIGUES?", "size": 124, "y": 210}
+ ],
+ "audio": {"musica": {"archivo": "musica/laberinto.ogg", "desde": 0, "vol": 0.4}, "golpes": [1.85]},
+ "variantes": {
+  "A": {},
+  "B": {"planos": [
+   {"clip": "general/peligro_cuervo_sfx.mp4", "desde": 2.15, "hasta": 2.35, "vel": 1.0, "zoom": 1.12, "foco": [0.5, 0.5]},
+   {"clip": "general/peligro_cuervo_sfx.mp4", "desde": 2.35, "hasta": 3.6, "vel": 0.55, "zoom": 1.12, "foco": [0.5, 0.5], "estela": false},
+   {"clip": "general/peligro_cuervo_sfx.mp4", "desde": 3.6, "hasta": 5.4, "vel": 0.9, "zoom": 1.12, "foco": [0.5, 0.5], "estela": false}],
+   "textos": [
+   {"t0": 0.0, "t1": 2.4, "texto": "¡AL LADRÓN!", "size": 150, "y": 210},
+   {"t0": 2.8, "t1": 9, "texto": "¿LO PERSIGUES?", "size": 124, "y": 210}],
+   "audio": {"musica": {"archivo": "musica/laberinto.ogg", "desde": 0, "vol": 0.4}, "golpes": [1.38]}}
+ }
+}

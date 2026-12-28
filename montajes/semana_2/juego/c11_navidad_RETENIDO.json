@@ -1,0 +1,60 @@
+{
+ "salida": "c11_navidad_RETENIDO",
+ "planos": [
+  {
+   "clip": "floral/momento_dragon_persecucion_floquet_de_neu_cap24_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 4.9
+  }
+ ],
+ "notas": "NO PUBLICAR hasta confirmar que el Especial de Navidad (1.3.0) está en producción.",
+ "duracion": 6.35,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.4,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 4.9,
+   "y": 330,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "¿QUIÉN LLEGA POR NAVIDAD?",
+     "fs": 70,
+     "entrada": "pop"
+    },
+    {
+     "en": 2.8,
+     "texto": "FLOQUET DE NEU",
+     "estilo": "jugar",
+     "fs": 100,
+     "entrada": "golpe"
+    }
+   ],
+   "sellos": [
+    {
+     "en": 2.8,
+     "dx": 0,
+     "dy": 150,
+     "ancho": 150,
+     "rot": -14,
+     "sonido": "perfecta",
+     "vol": 0.85
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 4.9
+ },
+ "variantes": {
+  "A": {}
+ }
+}

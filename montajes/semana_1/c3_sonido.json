@@ -1,0 +1,17 @@
+{
+ "salida": "c3_sonido",
+ "notas": "Sube el volumen: solo los sonidos del juego. Capítulo 30 (Jardín), monedas y rosas en cadena hasta el pergamino.",
+ "planos": [
+  {"clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4", "desde": 26.2, "hasta": 27.3, "vel": 1.1},
+  {"clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4", "desde": 6.6, "hasta": 7.4, "vel": 1.1},
+  {"clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4", "desde": 8.4, "hasta": 9.05, "vel": 1.1},
+  {"clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4", "desde": 11.0, "hasta": 11.75, "vel": 1.1},
+  {"clip": "jardin/jardin_recorrido_sin_dragon_sfx.mp4", "desde": 28.7, "hasta": 29.95, "vel": 1.1}
+ ],
+ "textos": [
+  {"t0": 0.0, "t1": 1.5, "texto": "SUBE EL\nVOLUMEN", "size": 140, "y": 210}
+ ],
+ "audio": {"sfx_vol": 1.4, "extras": [{"archivo": "musica/victoria_perfecta.ogg", "en": 3.75, "vol": 0.7}]},
+ "bucle": 0.2,
+ "variantes": {"A": {}, "B": {"textos": []}}
+}

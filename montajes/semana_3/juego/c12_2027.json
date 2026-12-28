@@ -1,0 +1,95 @@
+{
+ "salida": "c12_2027",
+ "planos": [
+  {
+   "clip": "general/mapa_tallo_1_50_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 6.4
+  }
+ ],
+ "notas": "El mapa de capítulos sube por el tallo del 1 al 50.",
+ "duracion": 7.85,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/menu_mapa.ogg",
+  "desde": 31.0,
+  "vol": 0.45,
+  "fundido": 0.5
+ },
+ "sonidos": [],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 6.4,
+   "y": 1000,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "50 CAPÍTULOS",
+     "entrada": "pop"
+    },
+    {
+     "en": 3.2,
+     "texto": "¿HASTA CUÁL LLEGAS?",
+     "fs": 76,
+     "sonido": "pestana"
+    }
+   ]
+  },
+  {
+   "desde": 4.0,
+   "hasta": 6.4,
+   "y": 1150,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 4.0,
+     "texto": "EN 2027",
+     "estilo": "jugar",
+     "fs": 100,
+     "entrada": "golpe"
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "desde": 6.4
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": [
+    {
+     "desde": 1.0,
+     "hasta": 6.4,
+     "y": 1000,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 1.0,
+       "texto": "¿HASTA CUÁL LLEGAS?",
+       "fs": 76,
+       "sonido": "modal_abrir"
+      }
+     ]
+    },
+    {
+     "desde": 4.0,
+     "hasta": 6.4,
+     "y": 1150,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 4.0,
+       "texto": "EN 2027",
+       "estilo": "jugar",
+       "fs": 100,
+       "entrada": "golpe"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

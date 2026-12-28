@@ -1,0 +1,80 @@
+{
+ "salida": "c9_despues",
+ "planos": [
+  {
+   "clip": "jardin/fuego_plano_amplio_cap25_sfx.mp4",
+   "desde": 0.0,
+   "hasta": 13.8,
+   "vel": 3.0
+  }
+ ],
+ "notas": "Capítulo 25: el dragón quema el jardín entero mientras el caballero escapa (x3).",
+ "duracion": 6.05,
+ "sfx_vol": 1.0,
+ "musica": {
+  "archivo": "musica/dragon_60s.ogg",
+  "desde": 3.65,
+  "vol": 0.38,
+  "fundido": 0.5
+ },
+ "sonidos": [
+  {
+   "en": 0.35,
+   "nombre": "dragon_rugido",
+   "vol": 0.9
+  }
+ ],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 4.6,
+   "y": 330,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "ANTES DEL DRAGÓN…",
+     "entrada": "pop"
+    },
+    {
+     "en": 3.2,
+     "texto": "…Y DESPUÉS",
+     "estilo": "jugar",
+     "fs": 110,
+     "entrada": "golpe"
+    }
+   ],
+   "sellos": []
+  }
+ ],
+ "cierre": {
+  "desde": 4.6
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "cintas": [
+    {
+     "desde": 1.0,
+     "hasta": 4.6,
+     "y": 330,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 1.0,
+       "texto": "EL DRAGÓN NO PERDONA",
+       "sonido": "modal_abrir"
+      },
+      {
+       "en": 3.2,
+       "texto": "…Y DESPUÉS",
+       "estilo": "jugar",
+       "fs": 110,
+       "entrada": "golpe"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

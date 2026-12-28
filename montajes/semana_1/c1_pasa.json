@@ -1,0 +1,111 @@
+{
+ "salida": "c1_pasa",
+ "notas": "¿Pasa o no pasa? Capítulo 50, el fuego del dragón a una casilla. Congelado con latido y cámara lenta en el roce.",
+ "planos": [
+  {
+   "clip": "jardin/momento_dragon_persecucion_sfx.mp4",
+   "desde": 0.9,
+   "hasta": 2.4,
+   "vel": 1.35,
+   "zoom": 1.15,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "congela": 1.4
+  },
+  {
+   "clip": "jardin/momento_dragon_persecucion_sfx.mp4",
+   "desde": 2.4,
+   "hasta": 3.3,
+   "vel": 0.5,
+   "zoom": 1.15,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "estela": false
+  },
+  {
+   "clip": "jardin/momento_dragon_persecucion_sfx.mp4",
+   "desde": 3.3,
+   "hasta": 4.75,
+   "vel": 1.35,
+   "zoom": 1.15,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t0": 0.0,
+   "t1": 1.11,
+   "texto": "¿PASA?",
+   "size": 170,
+   "y": 220
+  },
+  {
+   "t0": 1.12,
+   "t1": 2.51,
+   "texto": "¿SÍ O NO?",
+   "size": 150,
+   "y": 220,
+   "pulso": 0.5455,
+   "pop": false
+  },
+  {
+   "t0": 3.1,
+   "t1": 9,
+   "texto": "¡POR UN PELO!",
+   "size": 128,
+   "y": 220
+  }
+ ],
+ "audio": {
+  "musica": {
+   "archivo": "musica/dragon_60s.ogg",
+   "desde": 3.65,
+   "vol": 0.5
+  },
+  "silencios": [
+   [
+    1.11,
+    2.51
+   ]
+  ],
+  "latidos": [
+   [
+    1.11,
+    2.51
+   ]
+  ],
+  "golpes": [
+   2.51
+  ]
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "textos": [
+    {
+     "t0": 1.12,
+     "t1": 2.51,
+     "texto": "¿SÍ O NO?",
+     "size": 150,
+     "y": 220,
+     "pulso": 0.5455,
+     "pop": false
+    },
+    {
+     "t0": 3.1,
+     "t1": 9,
+     "texto": "¡POR UN PELO!",
+     "size": 128,
+     "y": 220
+    }
+   ]
+  }
+ }
+}

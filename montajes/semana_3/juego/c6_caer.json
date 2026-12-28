@@ -1,0 +1,126 @@
+{
+ "salida": "c6_caer",
+ "planos": [
+  {
+   "clip": "jardin/momento_derrota_avispa_sfx.mp4",
+   "desde": 1.0,
+   "hasta": 2.45
+  },
+  {
+   "clip": "jardin/momento_derrota_espinas_sfx.mp4",
+   "desde": 1.0,
+   "hasta": 2.45
+  },
+  {
+   "clip": "jardin/momento_derrota_dragon_sfx.mp4",
+   "desde": 1.0,
+   "hasta": 2.45
+  }
+ ],
+ "cintas": [
+  {
+   "desde": 0.0,
+   "hasta": 4.35,
+   "y": 300,
+   "fs": 88,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "3 FORMAS DE CAER",
+     "entrada": "pop"
+    }
+   ]
+  },
+  {
+   "desde": 0.0,
+   "hasta": 4.35,
+   "y": 450,
+   "fs": 66,
+   "pasos": [
+    {
+     "en": 0.0,
+     "texto": "1/3 · AVISPAS",
+     "entrada": "pop"
+    },
+    {
+     "en": 1.45,
+     "texto": "2/3 · ESPINAS",
+     "sonido": "pestana"
+    },
+    {
+     "en": 2.9,
+     "texto": "3/3 · DRAGÓN",
+     "sonido": "pestana"
+    }
+   ]
+  }
+ ],
+ "notas": "Tres derrotas cortadas en el golpe; sin el pergamino de derrota.",
+ "duracion": 5.8,
+ "sfx_vol": 1.0,
+ "musica": null,
+ "sonidos": [],
+ "cierre": {
+  "desde": 4.35
+ },
+ "variantes": {
+  "A": {},
+  "B": {
+   "planos": [
+    {
+     "clip": "jardin/momento_derrota_dragon_sfx.mp4",
+     "desde": 1.0,
+     "hasta": 2.45
+    },
+    {
+     "clip": "jardin/momento_derrota_espinas_sfx.mp4",
+     "desde": 1.0,
+     "hasta": 2.45
+    },
+    {
+     "clip": "jardin/momento_derrota_avispa_sfx.mp4",
+     "desde": 1.0,
+     "hasta": 2.45
+    }
+   ],
+   "cintas": [
+    {
+     "desde": 0.0,
+     "hasta": 4.35,
+     "y": 300,
+     "fs": 88,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "3 FORMAS DE CAER",
+       "entrada": "pop"
+      }
+     ]
+    },
+    {
+     "desde": 0.0,
+     "hasta": 4.35,
+     "y": 450,
+     "fs": 66,
+     "pasos": [
+      {
+       "en": 0.0,
+       "texto": "1/3 · DRAGÓN",
+       "entrada": "pop"
+      },
+      {
+       "en": 1.45,
+       "texto": "2/3 · ESPINAS",
+       "sonido": "pestana"
+      },
+      {
+       "en": 2.9,
+       "texto": "3/3 · AVISPAS",
+       "sonido": "pestana"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
